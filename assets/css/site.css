@@ -272,3 +272,6 @@ h1 em, h2 em, h3 em, .sig em{font-style:normal;color:var(--amber)}
 /* cabeçalho de Serviços mais largo, sem coluna estreita */
 .head--wide{max-width:min(100%,68ch)}
 .head--wide h2{max-width:none}
+/* Lista com check amarelo (púlpito) */
+.svc ul.lista-check li{padding-left:24px;color:var(--ink)}
+.svc ul.lista-check li::before{content:"✓";top:0;width:auto;height:auto;background:none;color:var(--amber);font-weight:700}
