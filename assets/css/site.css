@@ -275,3 +275,6 @@ h1 em, h2 em, h3 em, .sig em{font-style:normal;color:var(--amber)}
 /* Lista com check amarelo (púlpito) */
 .svc ul.lista-check li{padding-left:24px;color:var(--ink)}
 .svc ul.lista-check li::before{content:"✓";top:0;width:auto;height:auto;background:none;color:var(--amber);font-weight:700}
+.svc--wide.sem-foto{grid-template-columns:1fr}
+.svc--wide.sem-foto ul.lista-check{grid-template-columns:1fr 1fr;column-gap:32px;max-width:760px}
+@media (max-width:900px){ .svc--wide.sem-foto ul.lista-check{grid-template-columns:1fr} }
